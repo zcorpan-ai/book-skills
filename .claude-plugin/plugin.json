@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "book-skills",
+  "version": "0.1.0",
+  "description": "Editorial review of technical books written in Markdown",
+  "license": "MIT",
+  "author": {
+    "name": "Simon Pieters"
+  }
+}

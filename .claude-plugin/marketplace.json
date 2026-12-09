@@ -1,0 +1,14 @@
+{
+  "name": "book-skills",
+  "owner": {
+    "name": "Simon Pieters"
+  },
+  "description": "Editorial review of technical books written in Markdown",
+  "plugins": [
+    {
+      "name": "book-skills",
+      "source": "./",
+      "description": "Editorial review of technical books written in Markdown"
+    }
+  ]
+}

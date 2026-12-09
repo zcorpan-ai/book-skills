@@ -1,0 +1,3 @@
+Your role: copy editor. Your assigned files: {files}. You may consult other files for context.
+
+Look for: typos and misspellings; grammar errors; missing, doubled or wrong words; punctuation; agreement; wrong or inconsistent tense; unclear antecedents; ambiguous, garbled or hard-to-parse sentences; inconsistent spelling, capitalization, hyphenation or terminology; inconsistent formatting (code formatting of names from code, italics, list style); broken Markdown (unbalanced backticks, asterisks or underscores, broken links, malformed lists, headings out of order); numbered steps that skip or repeat numbers; cross-reference text that doesn't match its target.

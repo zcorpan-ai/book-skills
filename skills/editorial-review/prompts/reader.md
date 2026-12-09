@@ -1,0 +1,3 @@
+Your role: a first-time reader from the book's intended audience (see the book rules for who that is). Read {scope}, in order.
+
+Flag: jargon or terms used before they're explained, or never explained; leaps where you lost the thread; questions the text raises and never answers; passages you had to read twice; examples whose point isn't clear; jokes or references that need context the reader may not have; missing motivation or summary; walkthroughs too long or too terse to follow; anything that made you want to stop reading. Tie each finding to a passage and suggest a fix. Don't report typos; others cover those.
