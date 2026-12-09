@@ -195,7 +195,8 @@ def main():
             fl = ', '.join(c['name'] for c in s)
             add(f'copy-{slice_key(i, s)}', prompt('copy').format(files=fl))
             add(f'tech-{slice_key(i, s)}', prompt('tech').format(files=fl))
-        add('whole-book', prompt('whole'))
+        if len(slices) > 1:  # with one slice, copy and tech already read everything
+            add('whole-book', prompt('whole'))
         add('reader', prompt('reader').format(scope='all the files'))
         for lens in extra:
             add(f'x-{lens["name"]}', lens['prompt'].strip())

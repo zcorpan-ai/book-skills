@@ -1,6 +1,6 @@
 ---
 name: editorial-review
-description: Use when reviewing a book manuscript written in Markdown, the whole book or a change to it (a branch or PR), before publishing or merging. Isolated reviewer agents read only the manuscript; the agent then triages their findings, runs checks and fixes what should be fixed. Needs a repo with an `editorial-review.md` rules file, or a request that names a book or manuscript. Not for specs (WHATWG, W3C, IETF), documentation, READMEs, blog posts or code, which have their own review skills. Triggers on "editorial review of the book", "review the manuscript", "copyedit the book", "review this chapter".
+description: Use when reviewing a book manuscript written in Markdown, the whole book or a change to it (a branch or PR), before publishing or merging; also other long-form Markdown prose (blog posts, documentation, READMEs) when the user asks for this skill or the repo has an `editorial-review.md` rules file. Isolated reviewer agents read only the text; the agent then triages their findings, runs checks and fixes what should be fixed. Not for specs (WHATWG, W3C, IETF) or code, which have their own review skills. Triggers on "editorial review of the book", "review the manuscript", "copyedit the book", "review this chapter".
 ---
 
 # editorial-review

@@ -89,6 +89,12 @@ class Book(unittest.TestCase):
         self.assertTrue(any(j.startswith('copy-') for j in jobs))
         self.assertIn('A tiny test book', spec['jobs'][0]['prompt'])
 
+    def test_single_slice_skips_whole_book(self):
+        rules = self.repo / 'editorial-review.md'
+        rules.write_text(rules.read_text().replace('slice-lines = 40', 'slice-lines = 1000'))
+        _, spec, _ = self.prepare()
+        self.assertEqual([j['name'] for j in spec['jobs']], ['copy-1-one-to-two', 'tech-1-one-to-two', 'reader'])
+
     def test_change_small_and_large(self):
         two = self.repo / 'ms' / 'two.md'
         two.write_text(two.read_text().replace('Line 2.3 of text.', 'Line 2.3 of changed text.'))
