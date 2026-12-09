@@ -44,8 +44,8 @@ Scripts are in this skill's `scripts/` directory; run them with `python3` (3.11+
 
 ## Improving the skill
 
-- Skip this section if `~/.config/skill-improvement/opt-out` (under `$XDG_CONFIG_HOME` if set) lists `editorial-review`.
-- Jot notes in `~/.local/state/skill-improvement/book-skills.md` (under `$XDG_STATE_HOME` if set), headed with the version from `.claude-plugin/plugin.json` two directories up, when:
+- Skip this section if `~/.config/skill-improvement/opt-out` (under `$XDG_CONFIG_HOME` if set) lists `github.com/zcorpan-ai/book-skills#editorial-review`, this skill's id.
+- Jot notes in `~/.local/state/skill-improvement/github.com/zcorpan-ai/book-skills.md` (under `$XDG_STATE_HOME` if set), headed with the version from `.claude-plugin/plugin.json` two directories up, when:
   - a lens's findings were mostly dropped (paste `locate.py RUN_DIR --stats`);
   - a problem turned up after the review that no lens or check caught;
   - the rules file or the slicing needed a workaround;
