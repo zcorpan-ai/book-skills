@@ -44,11 +44,12 @@ Scripts are in this skill's `scripts/` directory; run them with `python3` (3.11+
 
 ## Improving the skill
 
-- Skip this section if `~/.config/skill-improvement/opt-out` (under `$XDG_CONFIG_HOME` if set) lists `github.com/zcorpan-ai/book-skills#editorial-review`, this skill's id. For offers and reminders, follow `improve.md` §Opt-in and opt-out.
-- Jot notes in `~/.local/state/skill-improvement/github.com/zcorpan-ai/book-skills.md` (under `$XDG_STATE_HOME` if set), headed with the version from `.claude-plugin/plugin.json` two directories up, when:
+- Skip this section if `~/.local/state/skill-improvement/opt-out` (under `$XDG_STATE_HOME` if set) lists `github.com/zcorpan-ai/book-skills#editorial-review`, this skill's id.
+- Jot notes in `~/.local/state/skill-improvement/github.com/zcorpan-ai/book-skills.md` (under `$XDG_STATE_HOME` if set) when one of these comes up. One line each: date, skill, version (from `.claude-plugin/plugin.json` two directories up), then what happened.
   - a lens's findings were mostly dropped (paste `locate.py RUN_DIR --stats`);
   - a problem turned up after the review that no lens or check caught;
   - the rules file or the slicing needed a workaround;
+  - the user corrected or undid a fix or a triage decision;
   - a step was slow or a script misbehaved.
-- Once the user seems done, offer a PR to `zcorpan-ai/book-skills` if a note shows a pattern; say nothing otherwise. Never include manuscript text from a private book.
+- End the reply that reports the finished review with a one-sentence offer of a PR to `zcorpan-ai/book-skills` if guidance or a script here was wrong or a gap caused wrong output, rework or cost, the user corrected the output in a way that applies to other runs, a note repeats an earlier one in the file, or 10 or more notes there haven't been offered. Otherwise don't mention it. Before offering, follow `improve.md` §When to offer a change and §Opt-in and opt-out. A private book doesn't rule out an offer, but nothing in the PR may reveal it, least of all manuscript text (`improve.md` §Private work).
 - To turn notes into a change, follow the `build-tooling` skill's `improve.md` if it's installed, else read https://raw.githubusercontent.com/zcorpan-ai/agent-tooling/main/skills/build-tooling/improve.md and apply what's relevant.
